@@ -1,4 +1,4 @@
-"""Local OpenAI-compatible model endpoints for `live/` and `analysis/`.
+"""Local OpenAI-compatible model endpoints for `analysis/` (and `live/` on the `live` branch).
 
 Nothing is hard-coded here. Configure the endpoints you own (vLLM, Ollama,
 LM Studio, ...) in one of two ways; the first reachable one is used:

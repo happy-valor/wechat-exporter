@@ -24,13 +24,13 @@
 > 截图隐私说明：上图中的账号、昵称、微信号、群名、消息、时间及数量均为程序生成的
 > **虚构演示数据**，不取自任何真实微信账号或聊天记录，也不是对真实截图进行模糊处理。
 
-## 导出之后：本地模型分析与实时参谋（可选）
+## 导出之后：本地模型分析（可选）
 
 - `analysis/`：把导出的 TXT 交给你自己的本地模型，生成关系变化分析、人格画像、心理学视角和回复守则。
-- `live/`：只读监听微信数据库，对方来消息后由本地模型给出情绪判断和候选回复，不自动发送。
+- 实时参谋（只读监听微信数据库、对方来消息后给出候选回复，不自动发送）在 [`live` 分支](../../tree/live)。
 
-两者都只连你在 `llm_endpoints.json`（参考 `llm_endpoints.example.json`）或环境变量 `LOCAL_LLM_ENDPOINTS` 里配置的
-OpenAI 兼容端点（vLLM / Ollama / LM Studio 等）。详见各目录的 README。
+分析只连你在 `llm_endpoints.json`（参考 `llm_endpoints.example.json`）或环境变量 `LOCAL_LLM_ENDPOINTS` 里配置的
+OpenAI 兼容端点（vLLM / Ollama / LM Studio 等）。详见 `analysis/README.md`。
 
 ## 功能
 

@@ -45,8 +45,5 @@ video/.orig/
 # local model endpoints (private: your own hosts)
 llm_endpoints.json
 
-# third-party skill source texts (kept locally only; see live/README.md)
-live/styles/*.source.md
-
 # local TTS venv for video/build_video.py
 .venv-kokoro/
